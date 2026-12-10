@@ -29,5 +29,9 @@ Cohen, K. M., Finney, S. C., Gibbard, P. L. and Fan, J.-X. (2013).
 The ICS International Chronostratigraphic Chart. \emph{Episodes},
 36(3): 199-204. \doi{10.18814/epiiugs/2013/v36i3/002}
 }
+\seealso{
+Other chronological data:
+\code{\link{pillar}}
+}
 \concept{chronological data}
 \keyword{datasets}

@@ -12,7 +12,7 @@ Datasets for teaching quantitative approaches and modeling in archaeology and pa
 }
 \details{
 \tabular{ll}{
-\strong{Version} \tab 1.5.1 \cr
+\strong{Version} \tab 1.6.0 \cr
 \strong{License} \tab GPL-3 \cr
 \strong{CRAN DOI} \tab \doi{10.32614/CRAN.package.folio} \cr
 \strong{Zenodo DOI} \tab \doi{10.5281/zenodo.4476182} \cr
@@ -29,6 +29,7 @@ Useful links:
 \itemize{
   \item \url{https://codeberg.org/tesselle/folio}
   \item \url{https://packages.tesselle.org/folio/}
+  \item \url{https://tesselle.r-universe.dev/folio}
   \item Report bugs at \url{https://codeberg.org/tesselle/folio/issues}
 }
 
@@ -36,11 +37,16 @@ Useful links:
 \author{
 \strong{Maintainer}: Nicolas Frerebeau \email{nicolas.frerebeau@u-bordeaux-montaigne.fr} (\href{https://orcid.org/0000-0001-5759-4944}{ORCID})
 
+Authors:
+\itemize{
+  \item Nicolas Frerebeau \email{nicolas.frerebeau@u-bordeaux-montaigne.fr} (\href{https://orcid.org/0000-0001-5759-4944}{ORCID})
+}
+
 Other contributors:
 \itemize{
   \item Brice Lebrun (\href{https://orcid.org/0000-0001-7503-8685}{ORCID}) (Logo designer) [artist]
-  \item Université Bordeaux Montaigne (03pbgwk21) [funder]
-  \item CNRS (02feahw73) [funder]
+  \item Université Bordeaux Montaigne (\href{https://ror.org/03pbgwk21}{ROR}) [funder]
+  \item CNRS (\href{https://ror.org/02feahw73}{ROR}) [funder]
 }
 
 }

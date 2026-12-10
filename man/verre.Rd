@@ -62,7 +62,7 @@ Barrera J., Velde B. (1989). A study of french medieval glass composition.
 \emph{Archéologie médiévale}, 19, 81-130. \doi{10.3406/arcme.1989.953}.
 }
 \seealso{
-Other chemical data: 
+Other chemical data:
 \code{\link{bronze}},
 \code{\link{kommos}}
 }

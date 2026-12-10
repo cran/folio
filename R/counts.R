@@ -98,6 +98,27 @@
 #' @keywords datasets
 "compiegne"
 
+#' Lithics from Ksar Akil
+#'
+#' A dataset of Palaeolithic stone tools from Ksar Akil, Lebanon.
+#' @format `r describe_dim(ksarakil, what_row = "levels")`:
+#'  \describe{
+#'    \item{level}{[`integer`]: level number, from earliest (25) to latest (12).}
+#'    \item{cores}{[`integer`]: counts of cores.}
+#'    \item{blanks}{[`integer`]: counts of blanks.}
+#'    \item{tools}{[`integer`]: counts of tools.}
+#'  }
+#' @references
+#'  Doran, J. E. and Hodson, F. R. (1975). *Mathematics and Computers in
+#'  Archaeology*. Edinburgh University Press, Edinburgh.
+#' @source
+#'  Baxter, M. and Cool, H. (2016). *Basic Statistical Graphics for
+#'  Archaeology with R: Life Beyond Excel*. Barbican Research Associates,
+#'  Nottingham.
+#' @family count data
+#' @keywords datasets
+"ksarakil"
+
 #' Medieval Ceramics from the Loire Basin
 #'
 #' A dataset containing the ceramic counts from the Loire Basin (France).

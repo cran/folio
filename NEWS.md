@@ -1,3 +1,10 @@
+# folio 1.6.0
+
+* Add the `fauna` dataset (compositional data).
+* Add the `ksarakil` dataset (count data).
+* Add the `loomweights` dataset (artefact data).
+* Add the `pillar` dataset (chronological data).
+
 # folio 1.5.1
 
 * Update package metadata.

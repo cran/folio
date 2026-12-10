@@ -19,10 +19,11 @@ birds
 A dataset of birds species abundance in remote European woodlands.
 }
 \seealso{
-Other count data: 
+Other count data:
 \code{\link{boves}},
 \code{\link{chevelon}},
 \code{\link{compiegne}},
+\code{\link{ksarakil}},
 \code{\link{loire}},
 \code{\link{merzbach}},
 \code{\link{mississippi}},

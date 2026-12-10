@@ -1,3 +1,52 @@
+#' Romano-British Faunal Assemblages
+#'
+#' A dataset of faunal assemblages from Romano-British civilian sites.
+#' @format `r describe_dim(fauna, what_row = "settlements")`:
+#'  \describe{
+#'    \item{Type}{[`factor`]: site type.}
+#'    \item{C}{[`numeric`]: percent of cattle.}
+#'    \item{P}{[`numeric`]: percent of pig.}
+#'    \item{SG}{[`numeric`]: percent of sheep/goat.}
+#'  }
+#' @references
+#'  King, A. C. (1984). Animal bones and the dietary identity of military and
+#'  civilian groups in Roman Britain, Germany and Gaul. In Blagg, T. F. C. and
+#'  King. A. C. (eds), *Military and Civilian in Roman Britain*. British
+#'  Archaeological Reports British Series 136, 187-217. Oxford.
+#'
+#'  King, A. C. (1999). Diet in the Roman world: a regional inter-site
+#'  comparison of the mammal bones. *Journal of Roman Archaeology*, 12, 168-202.
+#' @source
+#'  Baxter, M. and Cool, H. (2016). *Basic Statistical Graphics for
+#'  Archaeology with R: Life Beyond Excel*. Barbican Research Associates,
+#'  Nottingham.
+#' @family artefact data
+#' @keywords datasets
+"fauna"
+
+#' Loomweights from Pompeii
+#'
+#' A dataset of loomweights found in excavations at Insula VI.1, Pompeii, Italy.
+#' @format `r describe_dim(loomweights, what_row = "loomweights")`:
+#'  \describe{
+#'    \item{weight}{[`integer`]: weight in grams.}
+#'    \item{height}{[`integer`]: height in millimeters.}
+#'  }
+#' @references
+#'  Baxter, M. J. and Cool, H. E. M. (2008). Notes on the statistical analysis
+#'  of some loomweights from Pompeii. *Archeologia e Calcolatori*, 19, 49-66.
+#'
+#'  Baxter, M. J., Cool, H. E. M. and Anderson, M. A. (2010). Statistical
+#'  analysis of some loomweights from Pompeii: a postcript. *Archeologia e
+#'  Calcolatori*, 21, 185-200.
+#' @source
+#'  Baxter, M. and Cool, H. (2016). *Basic Statistical Graphics for
+#'  Archaeology with R: Life Beyond Excel*. Barbican Research Associates,
+#'  Nottingham.
+#' @family artefact data
+#' @keywords datasets
+"loomweights"
+
 #' Münsingen Cemetery
 #'
 #' A dataset of data set of artifact presence/absence for the Celtic
@@ -48,10 +97,10 @@
 #'
 #'  Strauss, E. J. (2007). *Roman Cargoes: Underwater Evidence from the Eastern
 #'  Mediterranean*. Doctoral thesis, University College London.
-#'  URL: \url{https://discovery.ucl.ac.uk/id/eprint/1349806}.
+#'  URL: \url{https://discovery.ucl.ac.uk/id/eprint/1349806/}.
 #' @source
 #'  Strauss, J. (2013). *Shipwrecks Database*. Version 1.0. Accessed 2022-08-13.
-#'  URL: \url{https://oxrep.classics.ox.ac.uk/databases/shipwrecks_database/}
+#'  URL: \url{https://oxrep.classics.ox.ac.uk/databases/shipwrecks_database/}.
 #' @note
 #'  This dataset contains typos and needs to be normalized.
 #' @family artefact data

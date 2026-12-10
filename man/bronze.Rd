@@ -45,7 +45,7 @@ So, J. (1995). \emph{Eastern Zhou ritual bronzes from the Arthur M. Sackler
 Collections}. New York: The Arthur M. Sackler Foundation.
 }
 \seealso{
-Other chemical data: 
+Other chemical data:
 \code{\link{kommos}},
 \code{\link{verre}}
 }

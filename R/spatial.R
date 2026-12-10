@@ -24,7 +24,7 @@
 #' # coord <- st_as_sf(inrap, coords = c("X", "Y"), crs = st_crs(2154))
 #' # plot(coord["region"])
 #' @source
-#'  \url{https://www.data.gouv.fr/fr/datasets/r/b098d16a-ae19-48e4-8c58-e659e0603acd}
+#'  \url{https://www.data.gouv.fr/api/1/datasets/r/b098d16a-ae19-48e4-8c58-e659e0603acd}
 #'  (last update: 2024-06-03)
 #' @family geographical data
 #' @keywords datasets

@@ -21,7 +21,7 @@ A \code{data.frame} with 625 observations (archaeological sites) and 11 variable
 }
 }
 \source{
-\url{https://www.data.gouv.fr/fr/datasets/r/b098d16a-ae19-48e4-8c58-e659e0603acd}
+\url{https://www.data.gouv.fr/api/1/datasets/r/b098d16a-ae19-48e4-8c58-e659e0603acd}
 (last update: 2024-06-03)
 }
 \usage{
@@ -41,7 +41,7 @@ Institut national de recherches archéologiques préventives (Inrap).
 # plot(coord["region"])
 }
 \seealso{
-Other geographical data: 
+Other geographical data:
 \code{\link{cities}}
 }
 \concept{geographical data}

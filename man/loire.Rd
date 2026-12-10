@@ -32,11 +32,12 @@ dans la longue durée (6e-19e s.)}. Suppléments à la revue Archéologique du
 Centre de la France, 79.
 }
 \seealso{
-Other count data: 
+Other count data:
 \code{\link{birds}},
 \code{\link{boves}},
 \code{\link{chevelon}},
 \code{\link{compiegne}},
+\code{\link{ksarakil}},
 \code{\link{merzbach}},
 \code{\link{mississippi}},
 \code{\link{zuni}}

@@ -31,10 +31,11 @@ chevelon
 A dataset of ground stone artifact counts from the Cholla project (USA).
 }
 \seealso{
-Other count data: 
+Other count data:
 \code{\link{birds}},
 \code{\link{boves}},
 \code{\link{compiegne}},
+\code{\link{ksarakil}},
 \code{\link{loire}},
 \code{\link{merzbach}},
 \code{\link{mississippi}},

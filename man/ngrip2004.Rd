@@ -37,14 +37,14 @@ Northern Hemisphere climate extending into the last interglacial period.
 \emph{Nature}, 431(7005), 147-151. \doi{10.1038/nature02805}
 }
 \seealso{
-Other palaeoenvironment data: 
+Other palaeoenvironment data:
 \code{\link{epica2008}},
 \code{\link{law2006}},
 \code{\link{lisiecki2005}},
 \code{\link{ngrip2010}},
 \code{\link{spratt2016}}
 
-Other isotopic data: 
+Other isotopic data:
 \code{\link{lisiecki2005}},
 \code{\link{ngrip2010}},
 \code{\link{nydal1996}},

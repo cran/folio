@@ -33,7 +33,9 @@ Archaeological and Historical Sciences}. Edinburgh University Press,
 Edinburgh, 215-232.
 }
 \seealso{
-Other artefact data: 
+Other artefact data:
+\code{\link{fauna}},
+\code{\link{loomweights}},
 \code{\link{shipwrecks}}
 }
 \concept{artefact data}

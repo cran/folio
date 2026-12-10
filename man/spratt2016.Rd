@@ -60,14 +60,14 @@ stack. \emph{Climate of the Past}, 12, 1079-1092.
 \doi{10.5194/cp-12-1079-2016}
 }
 \seealso{
-Other palaeoenvironment data: 
+Other palaeoenvironment data:
 \code{\link{epica2008}},
 \code{\link{law2006}},
 \code{\link{lisiecki2005}},
 \code{\link{ngrip2004}},
 \code{\link{ngrip2010}}
 
-Other isotopic data: 
+Other isotopic data:
 \code{\link{lisiecki2005}},
 \code{\link{ngrip2004}},
 \code{\link{ngrip2010}},

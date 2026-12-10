@@ -24,7 +24,7 @@ A \code{data.frame} with 1784 observations (wrecks) and 13 variables:
 }
 \source{
 Strauss, J. (2013). \emph{Shipwrecks Database}. Version 1.0. Accessed 2022-08-13.
-URL: \url{https://oxrep.classics.ox.ac.uk/databases/shipwrecks_database/}
+URL: \url{https://oxrep.classics.ox.ac.uk/databases/shipwrecks_database/}.
 }
 \usage{
 shipwrecks
@@ -41,10 +41,12 @@ Provinces}. British Archaeological Reports International Series 580. Oxford.
 
 Strauss, E. J. (2007). \emph{Roman Cargoes: Underwater Evidence from the Eastern
 Mediterranean}. Doctoral thesis, University College London.
-URL: \url{https://discovery.ucl.ac.uk/id/eprint/1349806}.
+URL: \url{https://discovery.ucl.ac.uk/id/eprint/1349806/}.
 }
 \seealso{
-Other artefact data: 
+Other artefact data:
+\code{\link{fauna}},
+\code{\link{loomweights}},
 \code{\link{munsingen}}
 }
 \concept{artefact data}

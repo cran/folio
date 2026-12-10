@@ -32,11 +32,12 @@ mississippi
 A dataset containing ceramic counts from the Mississippi region.
 }
 \seealso{
-Other count data: 
+Other count data:
 \code{\link{birds}},
 \code{\link{boves}},
 \code{\link{chevelon}},
 \code{\link{compiegne}},
+\code{\link{ksarakil}},
 \code{\link{loire}},
 \code{\link{merzbach}},
 \code{\link{zuni}}

@@ -44,7 +44,7 @@ form, infrastructure and spatial organisation in the Roman Empire.
 \emph{Antiquity}, 93(369): 702-718. \doi{10.15184/aqy.2018.192}.
 }
 \seealso{
-Other geographical data: 
+Other geographical data:
 \code{\link{inrap}}
 }
 \concept{geographical data}

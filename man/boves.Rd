@@ -21,10 +21,11 @@ A dataset containing the ceramic counts from the castle site of Boves
 10th to the 18th century and thirteen ceramic types.
 }
 \seealso{
-Other count data: 
+Other count data:
 \code{\link{birds}},
 \code{\link{chevelon}},
 \code{\link{compiegne}},
+\code{\link{ksarakil}},
 \code{\link{loire}},
 \code{\link{merzbach}},
 \code{\link{mississippi}},

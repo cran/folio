@@ -72,14 +72,14 @@ record. \emph{Quaternary Science Reviews}, 29:2828-2838.
 \doi{10.1016/j.quascirev.2009.10.013}.
 }
 \seealso{
-Other palaeoenvironment data: 
+Other palaeoenvironment data:
 \code{\link{epica2008}},
 \code{\link{law2006}},
 \code{\link{lisiecki2005}},
 \code{\link{ngrip2004}},
 \code{\link{spratt2016}}
 
-Other isotopic data: 
+Other isotopic data:
 \code{\link{lisiecki2005}},
 \code{\link{ngrip2004}},
 \code{\link{nydal1996}},

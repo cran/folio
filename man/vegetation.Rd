@@ -46,7 +46,7 @@ boxplot(
 )
 }
 \seealso{
-Other isotopic data: 
+Other isotopic data:
 \code{\link{lisiecki2005}},
 \code{\link{ngrip2004}},
 \code{\link{ngrip2010}},

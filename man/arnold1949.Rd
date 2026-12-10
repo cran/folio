@@ -30,7 +30,7 @@ arnold1949
 satisfactory."
 }
 \seealso{
-Other radiocarbon dating: 
+Other radiocarbon dating:
 \code{\link{intcal09}},
 \code{\link{intcal13}},
 \code{\link{intcal20}}

@@ -27,7 +27,7 @@ intcal09
 The IntCal series of radiocarbon calibration curves.
 }
 \seealso{
-Other radiocarbon dating: 
+Other radiocarbon dating:
 \code{\link{arnold1949}},
 \code{\link{intcal13}},
 \code{\link{intcal20}}

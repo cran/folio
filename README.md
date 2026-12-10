@@ -34,6 +34,7 @@ state and is being actively
 developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4476182.svg)](https://doi.org/10.5281/zenodo.4476182)
+[![SWH](https://archive.softwareheritage.org/badge/origin/https://codeberg.org/tesselle/folio/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://codeberg.org/tesselle/folio)
 <!-- badges: end -->
 
 ## Overview
@@ -55,10 +56,10 @@ dataset (see the documentation).**
 
 To cite folio in publications use:
 
-Frerebeau N (2025). *folio: Datasets for Teaching Archaeology and
+Frerebeau N (2026). *folio: Datasets for Teaching Archaeology and
 Paleontology*. Université Bordeaux Montaigne, Pessac, France.
-<doi:10.5281/zenodo.4476182> <https://doi.org/10.5281/zenodo.4476182>, R
-package version 1.5.1, <https://packages.tesselle.org/folio/>.
+<doi:10.5281/zenodo.4476182> <https://doi.org/10.5281/zenodo.4476182>. R
+package version 1.6.0, <https://packages.tesselle.org/folio/>.
 
 This package is a part of the tesselle project
 <https://www.tesselle.org>.
@@ -131,7 +132,7 @@ segments(
 abline(fit, col = "red")
 ```
 
-<img src="man/figures/README-unnamed-chunk-2-1.png" style="display: block; margin: auto;" />
+<img src="man/figures/README-unnamed-chunk-2-1.png" alt="" style="display: block; margin: auto;" />
 
 ## Related Works
 

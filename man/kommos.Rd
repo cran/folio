@@ -46,7 +46,7 @@ Age Harbor of Kommos, Crete. \emph{Hesperia}, 80, 511-558.
 \doi{10.2972/hesperia.80.4.0511}
 }
 \seealso{
-Other chemical data: 
+Other chemical data:
 \code{\link{bronze}},
 \code{\link{verre}}
 }

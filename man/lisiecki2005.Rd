@@ -42,14 +42,14 @@ globally distributed benthic d18O records. \emph{Paleoceanography}, 20,
 PA1003. \doi{10.1029/2004PA001071}
 }
 \seealso{
-Other palaeoenvironment data: 
+Other palaeoenvironment data:
 \code{\link{epica2008}},
 \code{\link{law2006}},
 \code{\link{ngrip2004}},
 \code{\link{ngrip2010}},
 \code{\link{spratt2016}}
 
-Other isotopic data: 
+Other isotopic data:
 \code{\link{ngrip2004}},
 \code{\link{ngrip2010}},
 \code{\link{nydal1996}},

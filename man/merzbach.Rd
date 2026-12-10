@@ -25,11 +25,12 @@ Cultural Transmission from Frequency Data: Equilibrium and Non-Equilibrium
 Assumptions. \emph{Scientific Reports}, 6(1). \doi{10.1038/srep39122}.
 }
 \seealso{
-Other count data: 
+Other count data:
 \code{\link{birds}},
 \code{\link{boves}},
 \code{\link{chevelon}},
 \code{\link{compiegne}},
+\code{\link{ksarakil}},
 \code{\link{loire}},
 \code{\link{mississippi}},
 \code{\link{zuni}}
